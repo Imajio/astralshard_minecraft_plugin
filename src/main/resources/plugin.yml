@@ -1,0 +1,36 @@
+name: AstralShard
+version: '${project.version}'
+main: org.gocraft.astralshard.AstralShard
+api-version: '1.21'
+author: GoCraft
+description: Сюжетный плагин «Астральный Осколок» — мир погиб 1000 лет назад, остался лишь сон.
+
+commands:
+  dreamworld:
+    description: Погрузиться в астральный сон
+    aliases: [dream, astralsleep]
+    permission: astralshard.dream
+    usage: /dreamworld
+  wake:
+    description: Проснуться и вернуться в реальность
+    aliases: [wakeup]
+    permission: astralshard.wake
+    usage: /wake
+  astral:
+    description: Сюжет «Астральный Осколок» — статус прогресса (управление сюжетом — только для админов)
+    permission: astralshard.use
+    usage: /astral
+
+permissions:
+  astralshard.dream:
+    description: Вход в астрал через /dreamworld
+    default: true
+  astralshard.wake:
+    description: Пробуждение через /wake
+    default: true
+  astralshard.use:
+    description: /astral — просмотр статуса прогресса (личного и общего)
+    default: true
+  astralshard.admin:
+    description: Управление эпизодами и ивентами
+    default: op
